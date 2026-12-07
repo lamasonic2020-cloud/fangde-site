@@ -245,7 +245,7 @@ header .btn{padding:11px 18px;font-size:14px;white-space:nowrap}
 .hero::before{content:"";position:absolute;inset:0;background:radial-gradient(75% 80% at 56% 46%,rgba(231,230,228,0) 25%,var(--bg1) 88%)}
 .hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.06fr) minmax(0,.94fr);grid-template-areas:"t p" "c p";grid-template-rows:auto 1fr;column-gap:clamp(36px,5.6vw,88px)}
 .ht{grid-area:t;position:relative}.hc{grid-area:c;position:relative}
-h1{font-size:clamp(36px,5.2vw,68px);line-height:1.36}
+h1{font-size:clamp(56px,7.4vw,104px);line-height:1.3}
 h1 .ln{display:block;white-space:nowrap}
 .hl{display:inline-block;color:#fbfaf8;background:linear-gradient(100deg,transparent .4%,var(--or) 1.8%,var(--or) 98.2%,transparent 99.6%) no-repeat 0 0/100% 100%;padding:0 .2em .05em;margin-left:-.1em}
 .hero p.s{color:var(--mid);margin:26px 0 32px;max-width:31em;font-size:clamp(16px,1.4vw,18px)}
@@ -478,8 +478,8 @@ header nav{display:none}header .wrap{gap:12px}
 <main id="top">
 <section class="hero"><div class="wrap">
 <svg class="road" aria-hidden="true"><path id="roadPath" d="M0 0"/><path class="rl" d="M0 0" pathLength="1"/><circle r="7" opacity="0"><animateMotion dur="3.6s" begin="2.2s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines=".45 0 .25 1"><mpath href="#roadPath"/></animateMotion><animate attributeName="opacity" dur="3.6s" begin="2.2s" repeatCount="indefinite" values="0;1;1;0" keyTimes="0;.06;.82;1"/></circle></svg>
-<div class="ht"><h1><span class="ln">幫你設計一個</span><span class="ln"><span class="hl">高單價方案</span></span><span class="ln">再鋪好一條</span><span class="ln"><span class="hl" id="roadStart">賣出去的路</span></span></h1>
-<p class="s">我是 Cody，只要你有用網路找客人，我就能把你的服務或產品重新設計成客人願意付更多的方案，再規劃他怎麼從看到你走到付錢</p></div>
+<div class="ht"><h1><span class="ln">有人看，</span><span class="ln"><span class="hl" id="roadStart">沒人買？</span></span></h1>
+<p class="s">我是 Cody。你的東西不是不好，是還沒變成客人想買的樣子。我幫你把方案改到客人願意付錢，再把他從看到你到付錢的路鋪好</p></div>
 <div class="svc"><p class="bar">兩個計畫都一整年，Cody 本人一對一</p>
 <a href="#plans"><span class="k">把現有的生意做大</span><h2>營收增長計畫</h2><p>方案重整、全年成長策略、活動文案</p><span class="ar"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></span></a>
 <a href="#plans"><span class="k">把經驗做成線上課程</span><h2>Moonshot 計畫</h2><p>高單價方案、線上課程、行銷路徑，我直接幫你做</p><span class="ar"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></span></a></div>
@@ -630,7 +630,7 @@ header nav{display:none}header .wrap{gap:12px}
     $('.ct').forEach(function(e){e.style.display='inline-block';e.style.minWidth=e.offsetWidth+'px';e.style.textAlign='right';ic.observe(e)});
   }
 
-  /* 首屏那條路：從標題「賣出去的路」走到方案 */
+  /* 首屏那條路：從標題「沒人買？」走到方案 */
   var wrap=document.querySelector('.hero .wrap'),a=document.getElementById('roadStart'),b=document.querySelector('.svc'),svg=document.querySelector('.road'),path=document.getElementById('roadPath'),line=document.querySelector('.road .rl');
   function at(el){var x=0,y=0;while(el&&el!==wrap){x+=el.offsetLeft;y+=el.offsetTop;el=el.offsetParent}return[x,y]}
   function road(){
