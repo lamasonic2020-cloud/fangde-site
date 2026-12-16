@@ -23,4 +23,4 @@ Allow: /
 User-agent: Google-Extended
 Allow: /
 
-Sitemap: https://lamasonic2020-cloud.github.io/fangde-site/sitemap.xml
+Sitemap: https://fangde.pages.dev/sitemap.xml
